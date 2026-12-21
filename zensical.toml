@@ -1,97 +1,136 @@
 [project]
-site_url = "https://316152922.github.io/ZBNCwiki"
-site_name=  "校园Wiki"
-site_description= "学生共建的本校校园百科"
-# site_author = "Your name"
-
-# copyright = "Copyright &copy; 2026 Your name"
-
-# repo_url = "https://github.com/user/repo"
-# repo_name = "user/repo"
-# edit_uri = "edit/main/docs/"
-
+site_url = "https://316152922.github.io/ZBNCwiki/"
+site_name = "淄博师专校园Wiki"
+site_description = "学生共建的校园学习、生活与服务百科"
+copyright = "内容由师生共建，仅作信息参考"
 
 nav = [
   { "首页" = "index.md" },
-  { "校园概况" = "about.md" },
-  { "学生社团" = "clubs.md" },
-  { "教务教学" = "academic.md" },
-  { "校园生活" = "life.md" },
-  { "贡献指南" = "contribute.md" },
-  { "FAQ" = "faq.md" }
+  { "开始使用" = [
+      { "概览" = "start/index.md" },
+      { "校园地图与校区" = "start/campus-map.md" },
+      { "报到与注册" = "start/registration.md" },
+      { "新生第一周清单" = "start/first-week.md" },
+      { "常见问题 FAQ" = "start/faq.md" },
+  ]},
+  { "学校概况" = [
+      { "概览" = "about/index.md" },
+      { "学校简介与历史沿革" = "about/history.md" },
+      { "办学条件" = "about/scale.md" },
+      { "学校标识与文化" = "about/identity.md" },
+      { "师资队伍" = "about/faculty.md" },
+      { "院系与专业" = "about/departments.md" },
+      { "教学建设与质量工程" = "about/teaching.md" },
+      { "科学研究与社会服务" = "about/research.md" },
+      { "国际交流与合作" = "about/international.md" },
+      { "招生与就业" = "about/admissions.md" },
+      { "荣誉与办学成果" = "about/honors.md" },
+  ]},
+  { "学习与教务" = [
+      { "概览" = "study/index.md" },
+      { "教务系统与选课" = "study/jw-system.md" },
+      { "课程与考试" = "study/courses-exams.md" },
+      { "学分绩点与毕业" = "study/credits.md" },
+      { "图书馆" = "study/library.md" },
+      { "自习空间" = "study/self-study.md" },
+      { "学习工具与平台" = "study/platforms.md" },
+      { "专业核心课程" = "study/majors.md" },
+      { "体育选课" = "study/pe-courses.md" },
+      { "公共选修课" = "study/electives.md" },
+      { "考证与竞赛" = "study/certificates.md" },
+      { "学期节奏与校历" = "study/calendar.md" },
+  ]},
+  { "校园生活" = [
+      { "概览" = "life/index.md" },
+      { "食堂与餐饮" = "life/canteen.md" },
+      { "咖啡厅与奶茶店" = "life/cafe.md" },
+      { "宿舍住宿" = "life/dorm.md" },
+      { "校园卡与一卡通" = "life/card.md" },
+      { "校园网络" = "life/network.md" },
+      { "快递与邮政" = "life/express.md" },
+      { "超市与便利店" = "life/shopping.md" },
+      { "打印复印" = "life/print.md" },
+      { "洗浴、开水与洗衣" = "life/bath-laundry.md" },
+      { "水电与空调" = "life/utilities.md" },
+      { "银行与 ATM" = "life/bank.md" },
+  ]},
+  { "交通出行" = [
+      { "概览" = "transport/index.md" },
+      { "到校路线" = "transport/arrival.md" },
+      { "校内交通" = "transport/campus-transport.md" },
+      { "校门开放时间" = "transport/gates.md" },
+  ]},
+  { "服务与办事" = [
+      { "概览" = "service/index.md" },
+      { "常用电话" = "service/contacts.md" },
+      { "一站式服务平台" = "service/one-stop.md" },
+      { "缴费与费用" = "service/fees.md" },
+      { "奖助学金与勤工助学" = "service/scholarships.md" },
+      { "证明与证件办理" = "service/certificates.md" },
+  ]},
+  { "健康与安全" = [
+      { "概览" = "health/index.md" },
+      { "校医院与就医" = "health/hospital.md" },
+      { "医保与报销" = "health/insurance.md" },
+      { "心理健康" = "health/mental.md" },
+      { "防诈骗指南" = "health/anti-fraud.md" },
+      { "安全与应急" = "health/emergency.md" },
+  ]},
+  { "校园文化" = [
+      { "概览" = "culture/index.md" },
+      { "学生社团" = "culture/clubs.md" },
+      { "校园活动与节日" = "culture/events.md" },
+      { "体育场馆" = "culture/sports.md" },
+      { "校园景点与参观" = "culture/scenery.md" },
+      { "军训指南" = "culture/military-training.md" },
+      { "校友与校园记忆" = "culture/alumni.md" },
+  ]},
+  { "关于本站" = [
+      { "贡献指南" = "meta/contribute.md" },
+      { "信息来源与更新" = "meta/sources.md" },
+      { "免责声明" = "meta/disclaimer.md" },
+  ]},
 ]
 
-
-# extra_css = ["stylesheets/extra.css"]
-# extra_javascript = ["javascripts/extra.js"]
-
 [project.theme]
-# variant = "classic"
-# custom_dir = "overrides"
-# favicon = "images/favicon.png"
-language = "en"
+language = "zh"
 features = [
   "announce.dismiss",
-  # "content.action.edit",
-  # "content.action.view",
+  "content.action.edit",
   "content.code.annotate",
   "content.code.copy",
   "content.code.select",
   "content.footnote.tooltips",
   "content.tabs.link",
   "content.tooltips",
-  # "header.autohide",
-  # "navigation.expand",
   "navigation.footer",
   "navigation.indexes",
   "navigation.instant",
   "navigation.instant.prefetch",
-  # "navigation.instant.progress",
   "navigation.path",
-  # "navigation.prune",
   "navigation.sections",
-  # "navigation.tabs",
-  # "navigation.tabs.sticky",
   "navigation.top",
   "navigation.tracking",
   "search.highlight",
-  # "toc.follow",
-  # "toc.integrate",
+  "toc.follow",
 ]
-
-# logo = "assets/logo.png"
-
-# [project.theme.icon]
-# logo = "lucide/smile"
-
-# [project.theme.font]
-# text = "Inter"
-# code = "Jetbrains Mono"
 
 [[project.theme.palette]]
 media = "(prefers-color-scheme)"
 toggle.icon = "lucide/sun-moon"
-toggle.name = "Switch to light mode"
+toggle.name = "切换深色模式"
 
 [[project.theme.palette]]
 media = "(prefers-color-scheme: light)"
 scheme = "default"
 toggle.icon = "lucide/sun"
-toggle.name = "Switch to dark mode"
+toggle.name = "切换深色模式"
 
 [[project.theme.palette]]
 media = "(prefers-color-scheme: dark)"
 scheme = "slate"
 toggle.icon = "lucide/moon"
-toggle.name = "Switch to system preference"
-
-# [[project.extra.social]]
-# icon = "fontawesome/brands/github"
-# link = "https://github.com/user/repo"
-
-# [[project.extra.social]]
-# icon = "fontawesome/brands/mastodon"
-# link = "https://fosstodon.org/@user"
+toggle.name = "跟随系统"
 
 [project.markdown_extensions]
 abbr = {}
@@ -101,25 +140,11 @@ def_list = {}
 footnotes = {}
 md_in_html = {}
 toc.permalink = true
-pymdownx.arithmatex.generic = true
-pymdownx.betterem = {}
-pymdownx.caret = {}
 pymdownx.details = {}
-pymdownx.emoji.emoji_generator = "zensical.extensions.emoji.to_svg"
-pymdownx.emoji.emoji_index = "zensical.extensions.emoji.twemoji"
-pymdownx.highlight.anchor_linenums = true
-pymdownx.highlight.line_spans = "__span"
-pymdownx.highlight.pygments_lang_class = true
-pymdownx.inlinehilite = {}
-pymdownx.keys = {}
-pymdownx.magiclink = {}
-pymdownx.mark = {}
-pymdownx.smartsymbols = {}
-# pymdownx.snippets.base_path = "includes"
 pymdownx.superfences.custom_fences = [
   { name = "mermaid", class = "mermaid", format = "pymdownx.superfences.fence_code_format" },
 ]
 pymdownx.tabbed.alternate_style = true
-pymdownx.tabbed.combine_header_slug = true
 pymdownx.tasklist.custom_checkbox = true
-pymdownx.tilde = {}
+pymdownx.highlight.anchor_linenums = true
+pymdownx.inlinehilite = {}

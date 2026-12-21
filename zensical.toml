@@ -1,7 +1,7 @@
 [project]
 site_url = "https://316152922.github.io/ZBNCwiki"
-site_name: 校园Wiki
-site_description: 学生共建的本校校园百科
+site_name=  "校园Wiki"
+site_description= "学生共建的本校校园百科"
 # site_author = "Your name"
 
 # copyright = "Copyright &copy; 2026 Your name"

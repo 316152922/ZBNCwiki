@@ -3,7 +3,7 @@ site_url = "https://316152922.github.io/ZBNCwiki/"
 site_name = "校园Wiki"
 site_description = "学生共建的校园学习、生活与服务百科"
 copyright = "内容由师生共建，仅作信息参考"
- 
+
 nav = [
   { "首页" = "index.md" },
   { "开始使用" = [
@@ -140,11 +140,25 @@ def_list = {}
 footnotes = {}
 md_in_html = {}
 toc.permalink = true
+pymdownx.arithmatex.generic = true
+pymdownx.betterem = {}
+pymdownx.caret = {}
 pymdownx.details = {}
+# 重点：emoji图标渲染配置，缺失就会原样输出图标文本
+pymdownx.emoji.emoji_generator = "zensical.extensions.emoji.to_svg"
+pymdownx.emoji.emoji_index = "zensical.extensions.emoji.twemoji"
+pymdownx.highlight.anchor_linenums = true
+pymdownx.highlight.line_spans = "__span"
+pymdownx.highlight.pygments_lang_class = true
+pymdownx.inlinehilite = {}
+pymdownx.keys = {}
+pymdownx.magiclink = {}
+pymdownx.mark = {}
+pymdownx.smartsymbols = {}
 pymdownx.superfences.custom_fences = [
   { name = "mermaid", class = "mermaid", format = "pymdownx.superfences.fence_code_format" },
 ]
 pymdownx.tabbed.alternate_style = true
+pymdownx.tabbed.combine_header_slug = true
 pymdownx.tasklist.custom_checkbox = true
-pymdownx.highlight.anchor_linenums = true
-pymdownx.inlinehilite = {}
+pymdownx.tilde = {}

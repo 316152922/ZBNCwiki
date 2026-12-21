@@ -10,14 +10,17 @@ site_description= "学生共建的本校校园百科"
 # repo_name = "user/repo"
 # edit_uri = "edit/main/docs/"
 
-nav:
-  - 首页: index.md
-  - 校园概况: about.md
-  - 学生社团: clubs.md
-  - 教务教学: academic.md
-  - 校园生活: life.md
-  - 贡献指南: contribute.md
-  - FAQ: faq.md
+
+nav = [
+  { "首页" = "index.md" },
+  { "校园概况" = "about.md" },
+  { "学生社团" = "clubs.md" },
+  { "教务教学" = "academic.md" },
+  { "校园生活" = "life.md" },
+  { "贡献指南" = "contribute.md" },
+  { "FAQ" = "faq.md" }
+]
+
 
 # extra_css = ["stylesheets/extra.css"]
 # extra_javascript = ["javascripts/extra.js"]
